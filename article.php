@@ -1,3 +1,7 @@
+<?php
+include "koneksi.php";
+?>
+
 <div class="container">
   <div class="row mb-2">
     <div class="col-md-6">
